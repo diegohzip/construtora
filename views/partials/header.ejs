@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EDIFIKAR</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+tailwind.config = {
+theme: {
+extend: {}
+}
+}
+</script>
+
+</head>
+
+<body class="bg-slate-100 text-slate-800">
+
+<!-- NAVBAR -->
+<header class="fixed w-full top-0 bg-white shadow z-50">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+<a href="/" class="text-2xl font-bold text-slate-900">
+EDIFIKAR
+</a>
+
+<nav class="hidden md:flex gap-8 items-center">
+
+<a href="/" class="hover:text-slate-600 transition">Home</a>
+<a href="/sobre" class="hover:text-slate-600 transition">Sobre</a>
+<a href="/projetos" class="hover:text-slate-600 transition">Projetos</a>
+
+<a href="#" class="bg-slate-900 text-white px-5 py-2 rounded-lg hover:bg-slate-700 transition">
+Solicitar Orçamento
+</a>
+
+</nav>
+
+<!-- MOBILE BUTTON -->
+<button id="menuBtn" class="md:hidden text-3xl">
+☰
+</button>
+
+</div>
+
+<!-- MOBILE MENU -->
+<div id="mobileMenu" class="hidden md:hidden px-6 pb-4">
+
+<a href="/" class="block py-2">Home</a>
+<a href="/sobre" class="block py-2">Sobre</a>
+<a href="/projetos" class="block py-2">Projetos</a>
+
+<a href="#" class="block mt-2 bg-slate-900 text-white px-4 py-2 rounded">
+Solicitar Orçamento
+</a>
+
+</div>
+
+</header>
+
+<script>
+document.addEventListener("DOMContentLoaded", ()=>{
+const btn = document.getElementById("menuBtn");
+const menu = document.getElementById("mobileMenu");
+
+btn.addEventListener("click", ()=>{
+menu.classList.toggle("hidden");
+});
+});
+</script>
+
+<!-- ESPAÇO PARA NAVBAR FIXA -->
+<div class="h-24"></div>

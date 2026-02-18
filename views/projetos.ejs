@@ -1,0 +1,92 @@
+<%- include('partials/header') %>
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+
+<h1 class="text-4xl font-bold mb-12">Projetos</h1>
+
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+<% projetos.forEach((p, i)=>{ %>
+
+<div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition">
+
+<img src="<%= p.fotos[0] %>" class="w-full h-48 object-cover">
+
+<div class="p-5">
+
+<h3 class="font-bold text-lg"><%= p.titulo %></h3>
+<p class="text-slate-500 text-sm"><%= p.local %></p>
+<p class="text-sm mt-2"><%= p.descricaoCurta %></p>
+
+<% if(p.fotos.length>1){ %>
+<button onclick="abrirModal(<%= i %>)"
+class="mt-4 bg-slate-900 text-white px-4 py-2 rounded hover:bg-slate-700 transition">
+Ver mais fotos
+</button>
+<% } %>
+
+</div>
+</div>
+
+<% }) %>
+
+</div>
+
+</section>
+
+
+<!-- MODAL -->
+<div id="modal" class="fixed inset-0 bg-black/70 hidden items-center justify-center z-50">
+
+<div class="bg-white max-w-4xl w-full rounded-xl overflow-hidden relative">
+
+<button onclick="fecharModal()"
+class="absolute right-4 top-3 text-2xl font-bold">
+×
+</button>
+
+<!-- slider -->
+<div id="slider" class="flex overflow-x-auto scroll-smooth snap-x">
+</div>
+
+<div class="p-6">
+<h2 id="modalTitulo" class="text-2xl font-bold mb-2"></h2>
+<p id="modalDesc" class="text-slate-600"></p>
+</div>
+
+</div>
+</div>
+
+
+<script>
+
+const projetos = <%- JSON.stringify(projetos) %>;
+
+function abrirModal(index){
+
+const modal=document.getElementById("modal");
+const slider=document.getElementById("slider");
+
+slider.innerHTML="";
+
+projetos[index].fotos.forEach(f=>{
+slider.innerHTML+=`
+<img src="${f}"
+class="w-full max-h-[500px] object-cover flex-shrink-0 snap-center">
+`;
+});
+
+document.getElementById("modalTitulo").innerText=projetos[index].titulo;
+document.getElementById("modalDesc").innerText=projetos[index].descricaoCompleta;
+
+modal.classList.remove("hidden");
+modal.classList.add("flex");
+}
+
+function fecharModal(){
+document.getElementById("modal").classList.add("hidden");
+}
+
+</script>
+
+<%- include('partials/footer') %>
