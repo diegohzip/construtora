@@ -1,37 +1,156 @@
 <%- include('partials/header') %>
 
-<section class="max-w-7xl mx-auto px-6 py-20 text-center">
+<!-- HERO -->
+<section class="relative h-[85vh] flex items-center justify-center text-center">
 
-<h1 class="text-5xl font-bold text-slate-900 mb-6">
-Construindo com Solidez e Confiança
+<!-- IMAGEM DE FUNDO -->
+<div class="absolute inset-0">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1920&auto=format&fit=crop"
+class="w-full h-full object-cover">
+<div class="absolute inset-0 bg-black/60"></div>
+</div>
+
+<!-- CONTEÚDO -->
+<div class="relative text-white px-6 max-w-4xl">
+
+<h1 class="text-4xl md:text-6xl font-bold mb-6">
+Construindo sonhos com solidez e confiança
 </h1>
 
-<p class="text-lg text-slate-600 mb-8">
-Projetos modernos, execução precisa e compromisso com a qualidade.
+<p class="text-lg md:text-xl text-slate-200 mb-8">
+Projetos arquitetônicos, execução de obras e soluções completas
+para transformar seu espaço com qualidade e segurança.
 </p>
 
-<a href="#" class="bg-slate-900 text-white px-8 py-4 rounded-xl hover:bg-slate-700 transition">
-Solicitar Orçamento
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+
+<a href="https://wa.me/5548999019100?text=Olá%20quero%20um%20orçamento"
+target="_blank"
+class="bg-green-500 hover:bg-green-600 px-8 py-4 rounded-xl font-semibold transition">
+Falar no WhatsApp
 </a>
+
+<a href="/projetos"
+class="bg-white text-slate-900 hover:bg-slate-200 px-8 py-4 rounded-xl font-semibold transition">
+Ver Projetos
+</a>
+
+</div>
+
+</div>
 
 </section>
 
-<section class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-3 gap-10">
 
-<div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
-<h3 class="font-bold text-xl mb-2">Qualidade</h3>
-<p>Materiais selecionados e execução rigorosa.</p>
+
+<!-- SOBRE RESUMO -->
+<section class="max-w-7xl mx-auto px-6 py-20 grid md:grid-cols-2 gap-12 items-center">
+
+<div>
+
+<h2 class="text-3xl font-bold mb-6">EDIFIKAR Construtora</h2>
+
+<p class="text-slate-600 leading-relaxed mb-4">
+Desde 2017, atuamos no mercado da Construção Civil trazendo inovação,
+qualidade técnica e soluções completas para obras residenciais e comerciais.
+</p>
+
+<p class="text-slate-600 leading-relaxed mb-6">
+Além da execução de obras, desenvolvemos projetos arquitetônicos e complementares,
+integrando todas as etapas para garantir eficiência, economia e excelência no resultado final.
+</p>
+
+<a href="/sobre"
+class="bg-slate-900 text-white px-6 py-3 rounded-lg hover:bg-slate-700 transition">
+Conheça nossa história
+</a>
+
 </div>
 
-<div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
-<h3 class="font-bold text-xl mb-2">Confiança</h3>
-<p>Transparência em cada etapa da obra.</p>
+<div>
+    <img src="/images/arquiteto.jpg" class="rounded-xl shadow-lg w-full max-w-sm mx-auto h-[460px] object-cover object-top">    
 </div>
 
-<div class="bg-white p-8 rounded-xl shadow hover:shadow-lg transition">
-<h3 class="font-bold text-xl mb-2">Inovação</h3>
-<p>Projetos modernos e eficientes.</p>
+</section>
+
+
+
+<!-- SERVIÇOS -->
+<section class="bg-slate-100 py-20">
+
+<div class="max-w-7xl mx-auto px-6">
+
+<h2 class="text-3xl font-bold text-center mb-14">
+Nossos Serviços
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<div class="bg-white p-8 rounded-xl shadow hover:shadow-xl transition">
+<h3 class="font-semibold text-xl mb-3">Projetos Arquitetônicos</h3>
+<p class="text-slate-600">
+Plantas completas, estudos de fachada, layout funcional
+e soluções modernas alinhadas ao desejo do cliente.
+</p>
 </div>
+
+<div class="bg-white p-8 rounded-xl shadow hover:shadow-xl transition">
+<h3 class="font-semibold text-xl mb-3">Execução de Obras</h3>
+<p class="text-slate-600">
+Gestão técnica completa da obra, garantindo qualidade,
+prazo, segurança e melhor custo-benefício.
+</p>
+</div>
+
+<div class="bg-white p-8 rounded-xl shadow hover:shadow-xl transition">
+<h3 class="font-semibold text-xl mb-3">Projetos Complementares</h3>
+<p class="text-slate-600">
+Elétrico, estrutural, hidrossanitário, 3D e compatibilização
+total dos sistemas para máxima eficiência.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- DIFERENCIAL -->
+<section class="max-w-6xl mx-auto px-6 py-20 text-center">
+
+<h2 class="text-3xl font-bold mb-6">
+Solução completa para sua obra
+</h2>
+
+<p class="text-slate-600 text-lg leading-relaxed max-w-3xl mx-auto">
+Nossa atuação multidisciplinar permite planejar cada detalhe da construção,
+integrando arquitetura, estrutura, instalações e estética desde o início.
+Isso garante mais economia, menos imprevistos e melhor resultado final.
+</p>
+
+</section>
+
+
+
+<!-- CTA FINAL -->
+<section class="bg-slate-900 text-white py-20 text-center">
+
+<h2 class="text-3xl font-bold mb-6">
+Vamos tirar seu projeto do papel?
+</h2>
+
+<p class="text-slate-300 mb-8">
+Fale conosco e receba orientação profissional para iniciar sua obra com segurança.
+</p>
+
+<a href="https://wa.me/5548999019100?text=Olá%20quero%20um%20orçamento"
+target="_blank"
+class="bg-green-500 hover:bg-green-600 px-10 py-4 rounded-xl font-semibold transition">
+Solicitar Orçamento
+</a>
 
 </section>
 
